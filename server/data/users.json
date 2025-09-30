@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1759165157583",
+    "name": "JIGI",
+    "email": "jigi123@gmail.com",
+    "password": "$2a$12$eDrJqFAlmnOt5Td5DVwQnOohEMntIwydCNTRH6qICSH29W6E1Jy6q",
+    "createdAt": "2025-09-29T16:59:17.583Z",
+    "updatedAt": "2025-09-29T16:59:17.583Z"
+  },
+  {
+    "id": "1759165176254",
+    "name": "JIGI",
+    "email": "jid@gmail.com",
+    "password": "$2a$12$DluJC8wzPnctQJm1Vyq1xeUhGiwqZjGTcoiu5IHGz02tFjsNw3rSC",
+    "createdAt": "2025-09-29T16:59:36.254Z",
+    "updatedAt": "2025-09-29T16:59:36.254Z"
+  },
+  {
+    "id": "1759165205089",
+    "name": "Neha",
+    "email": "ngpatil0701@gmail.com",
+    "password": "$2a$12$IKz6ypUJ4SlxZbiap1K8uOLGTbAZkFu6AlHIXY8F9t3.uCNCD1W/S",
+    "createdAt": "2025-09-29T17:00:05.089Z",
+    "updatedAt": "2025-09-29T17:00:05.089Z"
+  }
+]
